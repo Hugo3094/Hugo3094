@@ -4,8 +4,7 @@ I got into data science through mathematics — not the other way around.
 
 After years of pure math (algebra, analysis, probability theory), I realized the problems that excited me most were the ones where uncertainty is the point: financial risk, forecasting, systems that fail in the tails. That's where I've been building ever since.
 
-I'm finishing my MS at **ENSAE Paris** with a Data Science internship at **Galeries Lafayette**, where I've been working on demand forecasting and inventory optimization for retail operations.  
-🎯 Looking for a **6-month internship** in Data Science / ML / Quantitative Finance — starting May 2026 · Paris · Europe · North America
+I'm finishing my MS at **ENSAE Paris** with a Data Science internship at **Galeries Lafayette**.
 
 ---
 
@@ -58,7 +57,7 @@ End-to-end ML pipeline with Random Forest & XGBoost, optimized for business metr
 - 🎓 Bachelor in Mathematics, with honors — **Université Paris-Cité** *(2019–2022)*
 
 **Experience**
-- 💼 Data Scientist Intern — **Galeries Lafayette** · demand forecasting, inventory optimization, Streamlit & MLflow *(Jun–Dec 2025)*
+- 💼 Data Scientist Intern — **Galeries Lafayette** ·*(Jun–Dec 2026)*
 - 📝 Master's Thesis — *Irreducible Polynomials over Finite Fields with Restricted Coefficients* *(2024–2025)*
 - 🏫 Teaching Assistant in probability, linear algebra & calculus — **Université Paris-Cité** *(2023–present)*
 
