@@ -2,9 +2,9 @@
 
 I got into data science through mathematics — not the other way around.
 
-After years of pure math (algebra, analysis, probability theory), I realized the problems that excited me most were the ones where uncertainty is the point: financial risk, forecasting, systems that fail in the tails. That's where I've been building ever since.
+I studied pure mathematics for years (Analysis, Algebra, Probability) and I wanted to keep that rigour — but apply it somewhere the output actually changes a decision. Financial risk and ML felt like the right place for that.
 
-I'm finishing my MS at **ENSAE Paris** with a Data Science internship at **Galeries Lafayette**.
+I'm currently finishing my MS at **ENSAE Paris** with a Data Science internship at **Galeries Lafayette**.
 
 ---
 
@@ -81,7 +81,7 @@ I've played chess seriously for years, and I think it shapes the way I approach 
 
 ## Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/lecointre-hugo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/Lecointre-Hugo)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hugo.lecointre@ensae.fr)
 
 I'm always happy to connect — whether you're working on something in ML, quant finance, or just want to compare opening prep. Feel free to reach out.
