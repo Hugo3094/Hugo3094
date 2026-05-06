@@ -8,7 +8,7 @@ I'm currently finishing my MS at **ENSAE Paris** with a Data Science internship 
 
 ---
 
-## What I'm working on
+## Recent Work
 
 **[Tail-GAN — Tail Risk Scenario Generation](https://github.com/Hugo3094/TailGAN_Project)**  
 Reproducing and extending [Cont et al., 2025] on real financial data (BTC, S&P 500, Gold, VIX).  
