@@ -2,7 +2,9 @@
  
 I'm a data scientist with a background in pure mathematics, and I like models that end up changing a decision.
  
-I recently finished my master's at **ENSAE Paris** and my internship at **Galeries Lafayette**, where I built and deployed a demand forecasting pipeline used by the ordering teams (WAPE from 75% to 35%). I'm looking for a Data Scientist position starting in January 2027.
+I recently finished my master's at **ENSAE Paris** and my internship at **Galeries Lafayette**, where I built and deployed a demand forecasting pipeline used by the ordering teams (WAPE from 75% to 35%). 
+
+I'm looking for a Data Scientist position starting in January 2027.
  
 ---
  
